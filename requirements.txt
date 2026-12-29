@@ -1,0 +1,6 @@
+# Direct dependencies for the minimal LLM gateway baseline
+fastapi==0.162.5
+uvicorn==0.54.0
+google-genai==2.33.0
+pydantic==2.14.4
+python-dotenv==1.2.5
