@@ -1,0 +1,8 @@
+{
+  "answer": "The command to check a version depends entirely on which CLI tool you are using. However, most CLI tools follow the standard conventions below.\n\n### 1. The Most Common Commands\nTry these in your terminal (try one at a time):\n*   `[command_name] --version` (Most common)\n*   `[command_name] -v`\n*   `[command_name] -V` (Note the capital V)\n\n---\n\n### 2. Examples for Popular Tools\nIf you are looking for a specific tool, here are the commands for the most common ones:\n\n*   **Node/NPM:** `node -v` or `npm -v`\n*   **Git:** `git --version`\n*   **Docker:** `docker --version`\n*   **AWS CLI:** `aws --version`\n*   **Python:** `python --version` or `python3 --version`\n*   **Azure CLI:** `az --version`\n*   **Google Cloud (gcloud):** `gcloud --version`\n*   **Kubectl:** `kubectl version --client`\n\n---\n\n### 3. If you don't know the command name\nIf you know the tool is installed but aren't sure what the command name is, you can try:\n\n*   **On macOS/Linux:** Type the first few letters of the tool and hit the **Tab** key twice. This will list all available commands starting with those letters.\n*   **On Windows:** Use the `where` command. For example, `where git`. This will show you the file path where the executable is located, confirming if it's in your system's PATH.\n\n**If you tell me which specific software or CLI you are trying to check, I can give you the exact command.**",
+  "model": "gemini-3.1-flash-lite",
+  "input_tokens": 9,
+  "output_tokens": 387,
+  "thinking_tokens": 0,
+  "latency_ms": 1696.24
+}
